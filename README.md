@@ -1,2 +1,17 @@
-# UGN-Craft-Website
-Official UGN Craft game website — explore, play, learn and follow development from UGN Studios.
+# UGN Craft — Official website
+
+The official hub for **UGN Studios' first full game**. UGN Craft is an original browser-based sandbox in ongoing development.
+
+- Official site: https://ugncraft.universalgaming.us/
+- Play: https://craft.sdk.universalgaming.us/
+- Game source: https://github.com/Universal-Gaming/UGN-Craft
+- UGN Studios Discord: https://discord.gg/h5YPnGNJCQ
+- Universal Gaming Network Discord: https://discord.universalgaming.us/
+
+The site is static, responsive, and deployed using GitHub Pages from the main branch. The wiki registry and recipes are snapshots of UGN Craft Preview 10.3 and should be refreshed as the game evolves. The visitor counter uses the same hits.sh service as UGN Links; it counts visits, not unique players.
+
+## Local preview
+
+Run `python -m http.server 8000` from the repository root and open http://localhost:8000/. No dependencies or build step are required.
+
+Concept art is illustrative and independent from in-game graphics. No gameplay or backend files in the UGN-Craft repository are modified.
